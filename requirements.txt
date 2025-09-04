@@ -1,0 +1,16 @@
+# Core dependencies
+requests>=2.31.0
+python-dotenv>=1.0.0
+
+# AI/ML (optional - only needed if using OpenAI directly)
+openai>=1.0.0
+
+# OCR and PDF processing (optional - only needed if processing PDFs/images)
+pdf2image>=1.17.0
+pytesseract>=0.3.10
+pillow>=10.0.0
+pikepdf>=8.10.1
+pymupdf>=1.24.9
+pydub>=0.25.1
+
+# GUI - tkinter comes built-in with Python, no installation needed
